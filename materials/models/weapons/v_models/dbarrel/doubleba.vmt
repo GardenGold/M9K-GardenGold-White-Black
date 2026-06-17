@@ -1,0 +1,13 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "models\weapons\v_models\dbarrel\dif"
+"Proxies"
+{
+        "AnimatedTexture"
+        {
+          "animatedTextureVar" "$basetexture"
+          "animatedTextureFrameNumVar" "$frame"
+          "animatedTextureFrameRate" "30"
+        }
+} 
+}

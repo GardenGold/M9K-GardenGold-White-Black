@@ -1,0 +1,13 @@
+"vertexlitgeneric"
+{
+"$basetexture" "models\weapons\v_models\m82\w2"
+"Proxies"
+{
+        "AnimatedTexture"
+        {
+          "animatedTextureVar" "$basetexture"
+          "animatedTextureFrameNumVar" "$frame"
+          "animatedTextureFrameRate" "15"
+        }
+} 
+}
